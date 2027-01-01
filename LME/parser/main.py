@@ -58,7 +58,7 @@ async def main():
 
     tasks = {
         "lme": lme_selenium_async(),
-        "antimony": antimony_parser(),
+        # "antimony": antimony_parser(),
         "westmetall": westmetall_async(),
         "lbma": lbma_prescious_async(),
         "kitco": kitco_parser_async(),
